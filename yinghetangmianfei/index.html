@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费在线看免费版网站_高清免费观影入口_在线影视免费观看</title>
+<meta name="description" content="映河堂是免费在线看免费版网站，汇聚高清电影、剧集、纪录片与短视频，免注册免登录，支持多端流畅播放与关键词检索。">
+<meta name="keywords" content="免费在线看免费版网站,高清免费影视,在线观影,免费视频网站">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0d3b4f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="映河堂 · 免费在线看免费版网站">
+<meta property="og:description" content="高清影视在线免费观看，免注册即点即播，分类清晰，移动端优先适配。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0d3b4f;
+  --brand-2:#12617c;
+  --accent:#e8a33d;
+  --accent-soft:#fdf1dd;
+  --ink:#17222a;
+  --ink-2:#40505c;
+  --line:#dbe4ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(13,59,79,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.65rem,4.2vw,2.55rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,3vw,1.85rem);color:var(--brand)}
+h3{font-size:1.06rem}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.section{padding:clamp(2.4rem,6vw,4.4rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-2);background:#e3f0f5;border-radius:99px;padding:.3rem .85rem;margin-bottom:.9rem;
+}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(13,59,79,.96);
+  backdrop-filter:blur(8px);
+  color:#eaf3f7;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;letter-spacing:.5px;color:#fff}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#f6c877);
+  display:grid;place-items:center;color:#0d3b4f;font-size:.95rem;font-weight:900;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;
+  border-radius:10px;padding:.4rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.nav-links a{
+  padding:.42rem .78rem;border-radius:9px;font-size:.94rem;color:#d9e8ef;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:rgba(255,255,255,.14);color:#fff}
+.nav-links a.is-active{background:var(--accent);color:#12222b;font-weight:700}
+.nav-links a:focus-visible,.nav-toggle:focus-visible,.btn:focus-visible,.chip:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;
+}
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(1100px 480px at 82% -10%,rgba(232,163,61,.32),transparent 62%),
+    linear-gradient(150deg,#0d3b4f 0%,#12617c 58%,#0f4f66 100%);
+  color:#eaf3f7;
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.8rem,7vw,4.6rem);
+  position:relative;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.08),transparent);
+}
+.hero p{color:#c8dde7}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{color:#fff}
+.hero-lead{font-size:clamp(.98rem,2.1vw,1.1rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;justify-content:center;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#12222b;box-shadow:0 8px 20px rgba(232,163,61,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(232,163,61,.44)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/9;object-fit:cover}
+.hero-card .cap{font-size:.86rem;color:#cfe3ec;margin-top:.7rem;line-height:1.6}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;max-width:32em}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:11px;padding:.7rem .8rem}
+.stat b{display:block;font-size:1.25rem;color:var(--accent)}
+.stat span{font-size:.8rem;color:#c8dde7}
+/* ---------- filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;min-width:220px}
+.search-box input{
+  flex:1;padding:.6rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fbfdfe;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(18,97,124,.16)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fbfdfe;color:var(--ink-2);
+  border-radius:99px;padding:.36rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.is-on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-tip{font-size:.86rem;color:var(--ink-2)}
+/* ---------- cards ---------- */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 34px rgba(13,59,79,.16);border-color:#bcd4de}
+.card-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dce8ee}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(13,59,79,.86);color:#fff;
+  font-size:.74rem;padding:.18rem .55rem;border-radius:6px;letter-spacing:.04em;
+}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1rem;color:var(--brand)}
+.card-body p{font-size:.88rem;margin:0;line-height:1.65}
+.card-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:#6b7d89;margin-top:auto;padding-top:.35rem}
+.rate{color:var(--accent);font-weight:700}
+.card-actions{display:flex;gap:.5rem;padding:0 1rem 1rem}
+.mini{
+  flex:1;border:1px solid var(--line);background:#fbfdfe;border-radius:9px;
+  font-size:.82rem;padding:.42rem .5rem;cursor:pointer;font-family:inherit;color:var(--ink-2);
+  transition:all .18s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5a11;font-weight:700}
+.mini.is-saved{background:#e3f0f5;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+.empty-note{display:none;padding:2rem;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);background:#fbfdfe}
+/* ---------- features ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:var(--radius);padding:1.15rem 1.2rem;transition:box-shadow .2s,border-color .2s;
+}
+.feature:hover{box-shadow:var(--shadow);border-left-color:var(--accent)}
+.feature h3{color:var(--brand);margin-bottom:.35rem}
+.feature p{font-size:.9rem;margin:0}
+/* ---------- split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.check-list li{padding-left:1.7rem;position:relative;color:var(--ink-2);font-size:.94rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:#e3f0f5;color:var(--brand);font-size:.72rem;display:grid;place-items:center;font-weight:800;
+}
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem 1.1rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.1rem;width:30px;height:30px;border-radius:9px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{margin-top:.5rem;color:var(--brand);font-size:.98rem}
+.step p{font-size:.88rem;margin:0}
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;max-width:56rem;margin-inline:auto}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand);font-size:.96rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.2rem;font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:.7rem 0 0;font-size:.9rem}
+/* ---------- cta / footer ---------- */
+.cta{
+  background:linear-gradient(120deg,#0d3b4f,#12617c);color:#eaf3f7;border-radius:18px;
+  padding:clamp(1.8rem,5vw,3rem);text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff}
+.cta p{color:#c8dde7;max-width:46em;margin-inline:auto}
+.site-footer{background:#0a2c3a;color:#b9d2dd;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#b9d2dd;transition:color .18s}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;font-size:.9rem}
+.site-footer p{color:#a7c2ce;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8fb0be;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+/* ---------- toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,26px);
+  background:rgba(13,59,79,.94);color:#fff;padding:.66rem 1.1rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:12px;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(13,59,79,.34);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.is-show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .stat-row{max-width:100%}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#0c3546;flex-direction:column;align-items:stretch;
+    padding:.6rem .9rem 1rem;gap:.2rem;border-bottom:1px solid rgba(255,255,255,.14);
+  }
+  .nav-links.is-open{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:8px}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .result-tip{order:3}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.2rem 0}
+  .stat-row{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .grid-cards{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top"><span class="mark">映</span>映河堂</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top" class="is-active">首页</a>
+      <a href="#library">免费片库</a>
+      <a href="#why">核心特点</a>
+      <a href="#guide">看片指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">免注册 · 即点即播 · 多端同步</span>
+        <h1>映河堂：免费在线看免费版网站，高清影视随手可及</h1>
+        <p class="hero-lead">很多人白天忙工作、晚上只有半小时空闲，最怕的是打开一个页面要注册、要下载、要等广告。映河堂把“免费在线看免费版网站”这件事做回最简单：打开网页、选片、播放。电影、剧集、纪录片、短视频四种内容自由切换，全部分类直达，页面按流量轻量化处理，地铁上、午休时都能顺畅打开。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">立即看免费片库</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>12800+</b><span>在架影视条目</span></div>
+          <div class="stat"><b>19 类</b><span>题材自由筛选</span></div>
+          <div class="stat"><b>3 秒</b><span>平均起播时间</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="映河堂免费在线看免费版网站首页的电影放映厅场景，观众在大银幕前等待开场" loading="lazy">
+        <p class="cap">今日主推「长夜有灯」4K 修复版，画质与音轨同步更新，免费在线看免费版网站入口直接选片即可播放。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片库 -->
+  <section class="section" id="library">
+    <div class="wrap">
+      <span class="eyebrow">Free Library</span>
+      <h2>免费片库：按题材找片，不用翻页等加载</h2>
+      <p>免费在线看免费版网站最讲究的是“找得到”。映河堂的片库按题材、时长与更新批次三层组织，每个条目都标注了清晰度、语言和上架时间。你可以在下方搜索框输入片名关键词，也可以点击标签快速筛选；筛选结果即时刷新，不需要整页重载。</p>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="输入片名或关键词，如：海边、旧城、长夜" aria-label="搜索片名或关键词">
+          <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="题材标签筛选">
+          <button class="chip is-on" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="movie" type="button">电影</button>
+          <button class="chip" data-cat="drama" type="button">剧集</button>
+          <button class="chip" data-cat="doc" type="button">纪录片</button>
+          <button class="chip" data-cat="short" type="button">短视频</button>
+        </div>
+        <p class="result-tip" id="resultTip">当前显示全部 8 个推荐条目</p>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-cat="movie" data-title="长夜有灯">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="电影《长夜有灯》夜色山城中的路灯与窗光画面" loading="lazy">
+            <span class="badge">4K 修复</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜有灯</h3>
+            <p>暴雨封城的夜里，一名维修电工循着失联信号找回整条街的灯，也找回了旧日邻里关系。</p>
+            <div class="card-meta"><span class="rate">★ 9.1</span><span>112 分钟</span><span>剧情</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="326">♡ 点赞 326</button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-title="海边旧城">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="剧集《海边旧城》海岸线与老城区屋顶的清晨风光" loading="lazy">
+            <span class="badge">更新至 18 集</span>
+          </div>
+          <div class="card-body">
+            <h3>海边旧城</h3>
+            <p>三代人经营一家修船铺，在拆迁与潮汐之间守住一门手艺，也解开一桩二十年前的旧事。</p>
+            <div class="card-meta"><span class="rate">★ 8.7</span><span>全 18 集</span><span>家庭</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="215">♡ 点赞 215</button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="河流手记">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="纪录片《河流手记》雾中的山间河道与林木画面" loading="lazy">
+            <span class="badge">高清纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>河流手记</h3>
+            <p>沿一条内河溯流而上，记录渔民、渡口与水文站一年间的变化，声音全部现场采集。</p>
+            <div class="card-meta"><span class="rate">★ 9.3</span><span>96 分钟</span><span>自然</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="402">♡ 点赞 402</button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short" data-title="三分钟早餐">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=700&q=70" alt="短视频《三分钟早餐》餐桌上的面包与热饮早餐场景" loading="lazy">
+            <span class="badge">竖屏短视频</span>
+          </div>
+          <div class="card-body">
+            <h3>三分钟早餐</h3>
+            <p>上班前的三分钟能做出什么？十分钟一集的家常早食系列，配镜头清单和火候提示。</p>
+            <div class="card-meta"><span class="rate">★ 8.5</span><span>3 分钟×12</span><span>生活</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="158">♡ 点赞 158</button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="movie" data-title="雪线之上">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=700&q=70" alt="电影《雪线之上》雪山山脊与攀登者的远景" loading="lazy">
+            <span class="badge">杜比音效</span>
+          </div>
+          <div class="card-body">
+            <h3>雪线之上</h3>
+            <p>一支民间救援队在高海拔区域执行冬季任务，风雪与体力之外，最难的是做出取舍。</p>
+            <div class="card-meta"><span class="rate">★ 8.9</span><span>104 分钟</span><span>冒险</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="287">♡ 点赞 287</button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-title="写字楼的夏">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="剧集《写字楼的夏》办公室玻璃隔断与午后光线" loading="lazy">
+            <span class="badge">周更 2 集</span>
+          </div>
+          <div class="card-body">
+            <h3>写字楼的夏</h3>
+            <p>一份共享工位上的产品团队，在一年四季里经历上线、失败与重组，节奏轻快不悬浮。</p>
+            <div class="card-meta"><span class="rate">★ 8.4</span><span>全 24 集</span><span>职场</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="176">♡ 点赞 176</button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="纸张的重量">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70" alt="纪录片《纸张的重量》书页与印刷车间的工作场景" loading="lazy">
+            <span class="badge">人文纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>纸张的重量</h3>
+            <p>从旧印刷厂的铅字到今天的独立出版，四位编辑讲清楚一本书被做出来的全过程。</p>
+            <div class="card-meta"><span class="rate">★ 9.0</span><span>78 分钟</span><span>人文</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="241">♡ 点赞 241</button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="short" data-title="窗口的光">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=70" alt="短视频《窗口的光》室内窗边绿植与自然光画面" loading="lazy">
+            <span class="badge">竖屏短视频</span>
+          </div>
+          <div class="card-body">
+            <h3>窗口的光</h3>
+            <p>每周一个房间，只拍一天当中最好的那段光，顺便聊聊窗帘、墙面与家具的摆法。</p>
+            <div class="card-meta"><span class="rate">★ 8.6</span><span>5 分钟×20</span><span>家居</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="133">♡ 点赞 133</button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配到条目。可以换一个更短的片名关键词，或点击“全部”回到完整片库。</p>
+    </div>
+  </section>
+
+  <!-- 核心特点 -->
+  <section class="section" id="why">
+    <div class="wrap">
+      <span class="eyebrow">Why Yinghetang</span>
+      <h2>为什么映河堂适合日常免费在线看免费版网站</h2>
+      <p>在线观影的门槛，往往不在片源数量，而在播放体验。映河堂围绕“少等待、少打扰、少误触”做了四件具体的事，让免费在线看免费版网站不只是口号，而是每天都能用的入口。</p>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>免注册直接播</h3>
+          <p>不强制注册、不强制登录，打开条目就能看到清晰度与语言选项，播放进度自动记忆，换设备也能接着看。</p>
+        </div>
+        <div class="feature">
+          <h3>自适应码率</h3>
+          <p>根据当前网速自动在标清、高清、超清之间切换，弱网环境优先保连续播放，避免反复缓冲打断剧情。</p>
+        </div>
+        <div class="feature">
+          <h3>分类直达不迷路</h3>
+          <p>电影、剧集、纪录片、短视频四大类目，配合题材标签与关键词搜索，三秒内定位到想看的片子。</p>
+        </div>
+        <div class="feature">
+          <h3>页面轻、字更清楚</h3>
+          <p>首屏图片懒加载，控件对比度满足可读性，移动端按钮有足够点击面积，长时间浏览不累眼。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文介绍 -->
+  <section class="section" id="guide" style="background:#eaf2f6">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Watching Guide</span>
+        <h2>看片指南：把碎片时间用在该看的内容上</h2>
+        <p>免费在线看免费版网站的内容越多，选择困难就越明显。映河堂按照“时长”给出三条路径：十五分钟以内看短视频，四十分钟左右看一集剧，一个小时以上留给电影与纪录片。首页与片库都会标注时长信息，方便按剩余时间挑片。</p>
+        <ul class="check-list">
+          <li>通勤路上优先选剧集单集，进度自动保存，到站不丢。</li>
+          <li>午休时段推荐短视频合集，连播不断档，音量自动压低。</li>
+          <li>周末夜晚留给纪录片，超清画质配合现场音效更有沉浸感。</li>
+          <li>追更条目开启收藏，更新后在片库顶部第一时间提示。</li>
+        </ul>
+        <div class="hero-actions" style="margin-top:1.4rem">
+          <a class="btn btn-primary" href="#library">去片库按题材挑选</a>
+          <button class="btn btn-ghost" style="color:#0d3b4f;background:#dbe9f0;border-color:#c2d9e4" id="shareHint" type="button">分享给朋友</button>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="用户在沙发上用平板电脑浏览映河堂在线影视页面的场景" loading="lazy">
+    </div>
+  </section>
+
+  <!-- 步骤 -->
+  <section class="section" id="steps">
+    <div class="wrap">
+      <span class="eyebrow">How It Works</span>
+      <h2>四步完成一次在线观看</h2>
+      <p>流程只有四步，不需要安装插件，也不需要填写任何个人信息。免费在线看免费版网站的入口始终保持同一套路径，熟悉之后闭着眼也能操作。</p>
+      <div class="steps" style="margin-top:1.6rem">
+        <div class="step">
+          <h3>先选大类</h3>
+          <p>在片库标签区点选电影、剧集、纪录片或短视频，结果即时刷新。</p>
+        </div>
+        <div class="step">
+          <h3>再搜关键词</h3>
+          <p>输入片名中的两三个字即可，支持实时过滤，无结果时会给出换词提示。</p>
+        </div>
+        <div class="step">
+          <h3>确认清晰度</h3>
+          <p>条目卡片标注清晰度与语言，点击进入播放页面即可开始缓冲。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与更新</h3>
+          <p>喜欢的条目收藏后加入本地列表，后续更新与相关推荐一并提示。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#eaf2f6">
+    <div class="wrap">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问题</h2>
+      <p style="max-width:52em">关于免费在线看免费版网站的常见疑问，集中在这里答复。若仍有不清楚的地方，可通过页脚联系方式提交问题。</p>
+      <div class="faq" style="margin-top:1.4rem">
+        <details open>
+          <summary>真的不需要注册就能观看吗？</summary>
+          <p>是的。映河堂的核心条目全部免注册开放，打开页面即可播放。收藏与点赞会记录在当前设备，不会要求填写手机号或邮箱。</p>
+        </details>
+        <details>
+          <summary>为什么有些条目清晰度不同？</summary>
+          <p>片源本身的修复程度不同。标有“4K 修复”的条目来自重新扫描与修复版本，其余条目以高清为主。播放时会默认匹配最适合当前网速的清晰度。</p>
+        </details>
+        <details>
+          <summary>移动端流量会不会消耗很大？</summary>
+          <p>页面在移动网络下会自动选择较低码率，图片采用懒加载与压缩，单次浏览的常规流量消耗可以控制在较低水平。若使用流量观看，可在播放页手动锁定清晰度。</p>
+        </details>
+        <details>
+          <summary>收藏的条目会同步到其他设备吗？</summary>
+          <p>当前版本以本设备本地记录为主。若希望跨设备延续观看进度，可在播放页使用“复制链接”，在新设备打开同一链接即可定位到对应条目。</p>
+        </details>
+        <details>
+          <summary>怎么反馈找不到的片子？</summary>
+          <p>在页脚“联系与反馈”区域提交片名与年份，我们会按更新批次安排跟进，并在片库上架后同步记录。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>今晚的片子，从这里开始</h2>
+        <p>映河堂坚持把免费在线看免费版网站做得干净、耐看、好找。片库每日更新，推荐位每 24 小时轮换一次，欢迎把喜欢的条目收藏起来，下次打开直接接着看。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#library">回到免费片库</a>
+          <button class="btn btn-ghost" id="copyLink2" type="button">复制入口链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>映河堂</h3>
+        <p>映河堂是一个以观看体验为核心的免费在线看免费版网站，提供电影、剧集、纪录片与短视频的在线观看入口，页面轻量、分类清晰、移动端优先适配。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">免费片库</a></li>
+          <li><a href="#why">核心特点</a></li>
+          <li><a href="#guide">看片指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>内容咨询：hello@yinghetang.example</li>
+          <li>片名反馈：feedback@yinghetang.example</li>
+          <li>服务时间：周一至周日 09:00–21:00</li>
+          <li>内容更新：每日 08:00 与 20:00 两个批次</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 映河堂 · 免费在线看免费版网站</span>
+      <span>本站内容仅作在线观影体验展示，请合理使用网络资源</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var navLinks = document.getElementById("navLinks");
+  navToggle.addEventListener("click", function () {
+    var open = navLinks.classList.toggle("is-open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕ 关闭" : "☰ 菜单";
+  });
+  navLinks.querySelectorAll("a").forEach(function (a) {
+    a.addEventListener("click", function () {
+      navLinks.classList.remove("is-open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "☰ 菜单";
+      navLinks.querySelectorAll("a").forEach(function (x) { x.classList.remove("is-active"); });
+      a.classList.add("is-active");
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("is-show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("is-show");
+    }, 2200);
+  }
+
+  /* ---------- 复制链接 ---------- */
+  function copyLink() {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast("入口链接已复制，可粘贴到浏览器打开");
+      }).catch(function () {
+        showToast("复制失败，请手动复制地址栏链接");
+      });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = url;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); showToast("入口链接已复制"); }
+      catch (e) { showToast("复制失败，请手动复制地址栏链接"); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById("copyLink").addEventListener("click", copyLink);
+  document.getElementById("copyLink2").addEventListener("click", copyLink);
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById("shareHint").addEventListener("click", function () {
+    if (navigator.share) {
+      navigator.share({ title: document.title, text: "映河堂 · 免费在线看免费版网站", url: window.location.href })
+        .catch(function () { showToast("已取消分享"); });
+    } else {
+      showToast("长按地址栏链接即可分享给朋友");
+    }
+  });
+
+  /* ---------- 片库筛选 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var chips = document.querySelectorAll("#chips .chip");
+  var searchInput = document.getElementById("searchInput");
+  var resultTip = document.getElementById("resultTip");
+  var emptyNote = document.getElementById("emptyNote");
+  var currentCat = "all";
+
+  function applyFilter() {
+    var kw = (searchInput.value || "").trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var catOk = (currentCat === "all") || (card.dataset.cat === currentCat);
+      var title = (card.dataset.title + " " + card.textContent).toLowerCase();
+      var kwOk = !kw || title.indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? "" : "none";
+      if (ok) shown++;
+    });
+    var catName = { all: "全部", movie: "电影", drama: "剧集", doc: "纪录片", short: "短视频" }[currentCat];
+    resultTip.textContent = "「" + catName + "」" + (kw ? "关键词“" + kw + "”" : "") +
+      "：匹配到 " + shown + " 个条目";
+    emptyNote.style.display = shown === 0 ? "block" : "none";
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      chips.forEach(function (c) { c.classList.remove("is-on"); });
+      chip.classList.add("is-on");
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener("input", function () {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  searchInput.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") { e.preventDefault(); applyFilter(); }
+  });
+  document.getElementById("searchBtn").addEventListener("click", applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll(".mini.like").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var base = parseInt(btn.dataset.count, 10);
+      if (btn.classList.contains("is-liked")) {
+        btn.classList.remove("is-liked");
+        btn.textContent = "♡ 点赞 " + base;
+        showToast("已取消点赞");
+      } else {
+        btn.classList.add("is-liked");
+        btn.textContent = "♥ 已赞 " + (base + 1);
+        showToast("点赞成功，感谢支持");
+      }
+    });
+  });
+
+  document.querySelectorAll(".mini.save").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      if (btn.classList.contains("is-saved")) {
+        btn.classList.remove("is-saved");
+        btn.textContent = "☆ 收藏";
+        showToast("已取消收藏");
+      } else {
+        btn.classList.add("is-saved");
+        btn.textContent = "★ 已收藏";
+        showToast("已加入收藏，更新将在此提示");
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  function onScroll() {
+    if (window.scrollY > 420) { toTop.classList.add("is-show"); }
+    else { toTop.classList.remove("is-show"); }
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  toTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  /* ---------- 初始化 ---------- */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://yinghetang.example/#website",
+      "url": "https://yinghetang.example/",
+      "name": "映河堂",
+      "description": "免费在线看免费版网站，提供高清电影、剧集、纪录片与短视频的在线观看入口。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://yinghetang.example/#brand" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://yinghetang.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://yinghetang.example/#brand",
+      "name": "映河堂",
+      "url": "https://yinghetang.example/",
+      "logo": "https://yinghetang.example/logo.png",
+      "slogan": "免费在线看免费版网站，即点即播，少等待少打扰",
+      "description": "以观看体验为核心的在线影视入口，免注册观看，分类清晰，移动端优先适配。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
